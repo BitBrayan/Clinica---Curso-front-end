@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<title>Nossa Clínica - Hospital Veterinário</title>
+
+<link rel="icon" href="img/favicon.png" type="image/png">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="img/logopet2.png" alt="Logo BlueVet">
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="equipe.html">Equipe</a>
+        <a href="agendamento.html">Agendamento</a>
+        <a href="contatos.html">Contato <i class="fa-solid fa-envelope"></i></a>
+    </nav>
+</header>
+
+<main class="wrapper-contatos">
+    <section class="form-container">
+
+        <h2>📩 Entre em Contato</h2>
+
+        <p style="text-align: center; margin-bottom: 20px;">
+            Precisa de ajuda? Mande uma mensagem para nossa equipe! 🐕
+        </p>
+        <div id="mensagem-sucesso" class="mensagem-sucesso">
+                Mensagem enviada com sucesso! 🐾
+        </div>
+        <form id="form-contato">
+
+            <div class="formulario_vertical">
+
+                <input type="text" name="nome" placeholder="Seu nome completo:" required>
+                
+                <input type="tel" name="telefone" placeholder="Seu telefone (WhatsApp): +55 (DDD) ...">
+                
+                <input type="email" name="email" placeholder="Seu e-mail:" required>
+
+                <select name="assunto" class="select_custom" required>
+                    <option value="" disabled selected>Selecione o assunto:</option>
+                    <option value="duvidas">Dúvidas</option>
+                    <option value="ajuda">Ajuda</option>
+                    <option value="ouvidoria">Ouvidoria</option>
+                    <option value="compras">Compras</option>
+                </select>
+
+                <select name="unidade" class="select_custom" required>
+                    <option value="" disabled selected>Selecione a Unidade:</option>
+                    <option value="matriz">Unidade Matriz (Centro Mossoró)</option>
+                    <option value="norte">Unidade Secundária (Zona Norte Mossoró)</option>
+                </select>
+
+                <textarea 
+                    name="mensagem" 
+                    placeholder="Escreva sua mensagem aqui..." 
+                    rows="5"
+                    style="width: 100%; padding: 10px; border-radius: 10px; border: 1px solid #ccc; margin-bottom: 10px; font-family: 'Quicksand', sans-serif; resize: none; outline: none;"
+                    required>
+                </textarea>
+
+                <button type="submit">📨 Enviar Mensagem</button>
+
+            </div>
+
+        </form>
+
+    </section>
+</main>
+    
+<div class="footer">
+    <p>© 2026 Clínica - Todos os direitos reservados</p>
+    <a href="privacidade.html">
+        <p>Confira nossa política de privacidade</p>
+    </a>
+</div>
+
+<!-- IMPORTANTE: link para o JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
